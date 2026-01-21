@@ -168,7 +168,7 @@ const AppLayout: React.FC = () => {
   // Download CV function - generates and downloads a PDF-style resume
   const downloadCV = () => {
     const resumeContent = `
-RICKYL BELLOSSILLO
+RICKYL BELLOSILLO
 BSIT Student | Filamer Christian University
 ================================================================================
 
@@ -176,7 +176,7 @@ CONTACT INFORMATION
 -------------------
 LinkedIn: linkedin.com/in/rickyl-bellosillo-496204328
 Messenger: messenger.com/e2ee/t/24929223433447062
-Email: rickyl.bellossillo@email.com
+Email: rickyl.bellosillo@email.com
 
 ================================================================================
 
@@ -282,7 +282,7 @@ Available upon request.
 
 ================================================================================
 
-Generated from Rickyl Bellossillo's Portfolio
+Generated from Rickyl Bellosillo's Portfolio
 © 2025 All Rights Reserved
     `.trim();
 
@@ -293,7 +293,7 @@ Generated from Rickyl Bellossillo's Portfolio
     // Create download link
     const link = document.createElement('a');
     link.href = url;
-    link.download = 'Rickyl_Bellossillo_CV.txt';
+    link.download = 'Rickyl_Bellosillo_CV.txt';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -559,7 +559,7 @@ Generated from Rickyl Bellossillo's Portfolio
             <h1 className={`text-5xl md:text-7xl font-serif font-bold ${currentTheme.text} mb-4`}>
               Rickyl
               <span className={`block bg-gradient-to-r ${currentTheme.accent} bg-clip-text text-transparent`}>
-                Bellossillo
+                Bellosillo
               </span>
             </h1>
             <div className={`${currentTheme.textMuted} text-xl mb-8 h-8`}>
@@ -602,12 +602,12 @@ Generated from Rickyl Bellossillo's Portfolio
                 <div className={`absolute -inset-4 bg-gradient-to-r ${currentTheme.accent} rounded-3xl blur-xl opacity-30`} />
                 <img
                   src="https://d64gsuwffb70l.cloudfront.net/696869b298cfd7771dd0d347_1768451050096_31702540.jpg"
-                  alt="Rickyl Bellossillo"
+                  alt="Rickyl Bellosillo"
                   className="relative w-64 h-80 object-cover rounded-2xl shadow-lg"
                 />
               </div>
               <div className="mt-4 text-center">
-                <p className={`font-serif text-xl font-bold ${currentTheme.text}`}>Rickyl Bellossillo</p>
+                <p className={`font-serif text-xl font-bold ${currentTheme.text}`}>Rickyl Bellosillo</p>
                 <p className={`${currentTheme.textMuted} text-sm`}>BSIT Student</p>
               </div>
               {/* Floating badges */}
@@ -849,7 +849,7 @@ Generated from Rickyl Bellossillo's Portfolio
                   </div>
                 </a>
                 <a
-                  href="mailto:rickyl.bellossillo@email.com"
+                  href="mailto:rickyl.bellosillo@email.com"
                   className={`flex items-center gap-4 ${currentTheme.card} rounded-2xl p-4 border ${currentTheme.border} hover:shadow-lg transform hover:scale-105 transition-all duration-300`}
                 >
                   <div className="w-12 h-12 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 flex items-center justify-center text-white">
@@ -859,7 +859,7 @@ Generated from Rickyl Bellossillo's Portfolio
                   </div>
                   <div>
                     <p className={`font-medium ${currentTheme.text}`}>Email</p>
-                    <p className={`${currentTheme.textMuted} text-sm`}>rickyl.bellossillo@email.com</p>
+                    <p className={`${currentTheme.textMuted} text-sm`}>rickyl.bellosillo@email.com</p>
                   </div>
                 </a>
               </div>
@@ -930,7 +930,7 @@ Generated from Rickyl Bellossillo's Portfolio
       <footer className={`${currentTheme.card} backdrop-blur-sm border-t ${currentTheme.border} py-8 px-4 no-print`}>
         <div className="max-w-6xl mx-auto text-center">
           <p className={`font-serif text-2xl font-bold bg-gradient-to-r ${currentTheme.accent} bg-clip-text text-transparent mb-4`}>
-            Rickyl Bellossillo
+            Rickyl Bellosillo
           </p>
           <p className={`${currentTheme.textMuted} mb-6`}>BSIT Student | Filamer Christian University</p>
           <div className="flex justify-center gap-4 mb-6">
@@ -955,7 +955,7 @@ Generated from Rickyl Bellossillo's Portfolio
               </svg>
             </a>
             <a
-              href="mailto:rickyl.bellossillo@email.com"
+              href="mailto:rickyl.bellosillo@email.com"
               className={`w-10 h-10 rounded-full ${currentTheme.card} border ${currentTheme.border} flex items-center justify-center hover:shadow-lg transform hover:scale-110 transition-all duration-300`}
             >
               <svg className="w-5 h-5 text-pink-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -973,7 +973,7 @@ Generated from Rickyl Bellossillo's Portfolio
             </button>
           </div>
           <p className={`${currentTheme.textMuted} text-sm`}>
-            © 2025 Rickyl Bellossillo. All rights reserved.
+            © 2025 Rickyl Bellosillo. All rights reserved.
           </p>
         </div>
       </footer>
@@ -1053,7 +1053,7 @@ Generated from Rickyl Bellossillo's Portfolio
             <div ref={resumeRef} className="print-resume p-8 md:p-12">
               {/* Header */}
               <div className="text-center border-b-2 border-pink-300 pb-6 mb-6">
-                <h1 className="text-4xl font-serif font-bold text-gray-800 mb-2">RICKYL BELLOSSILLO</h1>
+                <h1 className="text-4xl font-serif font-bold text-gray-800 mb-2">RICKYL BELLOSILLO</h1>
                 <p className="text-lg text-pink-600 font-medium">BSIT Student | Filamer Christian University</p>
                 <div className="flex flex-wrap justify-center gap-4 mt-4 text-sm text-gray-600">
                   <span className="flex items-center gap-1">
@@ -1066,7 +1066,7 @@ Generated from Rickyl Bellossillo's Portfolio
                     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                     </svg>
-                    rickyl.bellossillo@email.com
+                    rickyl.bellosillo@email.com
                   </span>
                 </div>
               </div>
